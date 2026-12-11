@@ -71,6 +71,7 @@ Simple tasks should remain simple. The skill does not require planning, delegati
 - **Recoverability.** Preserve costly progress and reconcile actual state before resuming.
 - **Evidence over confidence.** Use reliable feedback, reuse valid evidence and stop when the required outcome is verified.
 - **Adaptive execution.** Adjust to changing circumstances, available capabilities and resource constraints without unnecessary bureaucracy.
+- **Compounding efficiency.** Turn recurring work into reusable tools, skills and shared knowledge when the investment pays off.
 
 ## Compatibility
 

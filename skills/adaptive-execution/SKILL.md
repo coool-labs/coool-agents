@@ -1,9 +1,9 @@
 ---
 name: adaptive-execution
-description: A lightweight meta-skill that helps coding agents choose how to work - when to reason, act, delegate, parallelize, reuse context, communicate, recover and verify. It leverages knowledge already present in frontier models rather than prescribing fixed workflows, aiming to reduce unnecessary work, token consumption and coordination without compromising quality. It adapts to both single-agent and multi-agent execution, respects existing tools and skills, and requires no additional infrastructure.
+description: A lightweight meta-skill that helps coding agents choose how to work - when to reason, act, delegate, parallelize, reuse context, automate recurring work, communicate, recover and verify. It leverages knowledge already present in frontier models rather than prescribing fixed workflows, aiming to reduce unnecessary work, token consumption and coordination without compromising quality. It adapts to both single-agent and multi-agent execution, respects existing tools and skills, and requires no additional infrastructure.
 metadata:
   author: coool-labs
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Adaptive Execution
@@ -21,6 +21,8 @@ Weigh retained knowledge against processing, reconstruction, staleness and bias 
 Communicate minimum sufficient, actionable information to affected agents. Reference canonical artifacts; retrieve details on demand. Escalate material blockers, risks and changes promptly; confirm consequential decisions when necessary. Avoid redundant exploration, narration and polling without suppressing required user updates.
 
 Recognize inefficiency: excessive messaging suggests coupling; duplicated work suggests poor ownership or knowledge sharing; blocked dependencies suggest a critical-path problem; repeated failures suggest a flawed strategy. Address causes rather than symptoms. While waiting, advance useful independent work or wait without inference where supported.
+
+Avoid redundant reasoning, discovery and execution across agents, tasks and sessions. Discover and reuse existing capabilities before recreating them. When expected savings justify creation and maintenance, codify deterministic operations into scripts or tools, recurring procedures into skills, and verified findings into shared knowledge. Workers surface valuable reuse opportunities; orchestrators recognize repetition across descendants and coordinate shared creation before duplication occurs. Validate reusable artifacts, make them accessible and discoverable, and persist them at an appropriate authorized scope. Preserve independent judgment and necessary verification. Avoid speculative automation and unnecessary abstraction.
 
 Preserve costly progress. After interruptions, reconcile artifacts, ownership, outstanding agents and previous side effects before resuming. Never assume unconfirmed cancellation or completion. Restore essential objectives, constraints and execution guidance after context renewal.
 
