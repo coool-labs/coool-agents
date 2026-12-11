@@ -3,7 +3,7 @@ name: continuity
 description: Maintain or resume a small live checkpoint for coding work that must survive quota limits, context loss, crashes, or switching between coding agents. Use when the user explicitly asks for continuity, interruption-safe work, cross-agent resume, or to continue an existing .agent/CONTINUITY.md. Do not activate merely because a coding task is long.
 metadata:
   author: coool-labs
-  version: "1.5.1"
+  version: "1.5.2"
 ---
 # Continuity
 
