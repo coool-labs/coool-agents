@@ -3,7 +3,7 @@ name: adaptive-execution
 description: A lightweight meta-skill that helps coding agents choose how to work - when to reason, act, delegate, parallelize, reuse context, automate recurring work, communicate, recover and verify. It leverages knowledge already present in frontier models rather than prescribing fixed workflows, aiming to reduce unnecessary work, token consumption and coordination without compromising quality. It adapts to both single-agent and multi-agent execution, respects existing tools and skills, and requires no additional infrastructure.
 metadata:
   author: coool-labs
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Adaptive Execution
