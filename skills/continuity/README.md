@@ -24,34 +24,11 @@ The checkpoint contains only the state another capable agent needs to resume wit
 
 The repository remains the source of truth.
 
-## Install
+## Installation and updates
 
-```bash
-npx skills add coool-labs/coool-agents --skill continuity
-```
+See the repository's [installation](../../README.md#install) and [update](../../README.md#update) guides.
 
-For specific agents:
-
-```bash
-npx skills add coool-labs/coool-agents \
-  --skill continuity \
-  -a codex \
-  -a claude-code \
-  -a opencode \
-  -a github-copilot
-```
-
-## Update
-
-```bash
-npx skills update continuity
-```
-
-Or update all installed skills:
-
-```bash
-npx skills update
-```
+Installation and updates are user-managed. Continuity has no required runtime dependencies and does not direct agents to install the skill or modify agent configuration as part of activation.
 
 ## Usage
 
@@ -192,4 +169,4 @@ More machinery should only be added if real-world usage shows that it is necessa
 
 ## License
 
-See the repository license.
+See the [repository license](../../LICENSE).

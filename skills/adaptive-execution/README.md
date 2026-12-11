@@ -10,34 +10,11 @@ Coding agents often know how to solve a problem but execute it inefficiently. Th
 
 Adaptive Execution provides concise decision principles that help agents recognize these situations and adjust their approach. It works with both single-agent and multi-agent workflows.
 
-## Install
+## Installation and updates
 
-```bash
-npx skills add coool-labs/coool-agents --skill adaptive-execution
-```
+See the repository's [installation](../../README.md#install) and [update](../../README.md#update) guides.
 
-To make it available across projects:
-
-```bash
-npx skills add coool-labs/coool-agents --skill adaptive-execution --global
-```
-
-To install it for selected coding agents:
-
-```bash
-npx skills add coool-labs/coool-agents \
-  --skill adaptive-execution \
-  -a codex \
-  -a claude-code \
-  -a opencode \
-  -a github-copilot
-```
-
-## Update
-
-```bash
-npx skills update adaptive-execution
-```
+Installation and updates are user-managed. Adaptive Execution has no required runtime dependencies and does not direct agents to install the skill or modify agent configuration as part of activation.
 
 ## Usage
 
@@ -53,7 +30,7 @@ For agents with native goal support:
 /goal Use adaptive-execution. Implement docs/spec.md and satisfy its acceptance criteria.
 ```
 
-For regular use, add this instruction to your global `AGENTS.md`, `CLAUDE.md` or equivalent agent instructions:
+For regular use, you can optionally add this instruction to your global `AGENTS.md`, `CLAUDE.md` or equivalent agent instructions:
 
 ```text
 Use adaptive-execution.
