@@ -14,7 +14,7 @@ When several workers may need decisions, use an existing issue/approval system o
 
 ## Recipe: discover, reuse, codify
 
-Before recreating a capability, search relevant existing tools, scripts, skills, project knowledge and artifacts within authorized scope. When repetition is observed or strongly expected, compare the cost of reuse/creation and maintenance with recurring execution cost. Workers surface valuable opportunities; the orchestrator coordinates one owner before multiple workers build the same helper. Use canonical, discoverable locations rather than private temporary copies. Verify accessibility across cooperating workspaces and communicate the reference to affected agents.
+First ask whether the underlying operation is necessary. Eliminate redundant obligations where authorized, simplify necessary work, then search relevant existing tools, scripts, skills, project knowledge and artifacts within authorized scope before recreating a capability. When repetition is observed or strongly expected, compare the cost of reuse/creation and maintenance with recurring execution cost. Workers surface valuable opportunities; the orchestrator coordinates one owner before multiple workers build the same helper. Use canonical, discoverable locations rather than private temporary copies. Verify accessibility across cooperating workspaces and communicate the reference to affected agents.
 
 Choose the smallest durable representation:
 
@@ -22,7 +22,7 @@ Choose the smallest durable representation:
 - A recurring judgment-driven procedure becomes a recipe or skill when useful.
 - A verified finding becomes scoped knowledge with evidence, applicability and freshness where relevant.
 
-Validate before sharing; for helpers that affect processes, permissions or resources, test safe behavior and failure paths before relying on them. Prefer existing implementations over generating new infrastructure. Share how to invoke/use the capability, assumptions and limits. Retire stale or superseded artifacts safely. Do not persist secrets, unverified speculation, unnecessary transcripts or project-specific changes globally without authority. Do not mistake independent investigation or necessary revalidation for waste.
+Validate before sharing; for helpers that affect processes, permissions or resources, test safe behavior and failure paths before relying on them. Prefer existing implementations over generating new infrastructure. Do not automate a self-imposed process merely because it repeats. If a helper requires another helper, task system or review process, reconsider whether the original mechanism should exist. Keep enabling work bounded by its expected contribution to delivery and reliability; reassess when it expands or obstructs the critical path. Essential safety, verification and recovery controls still need adequate implementation and validation. Share how to invoke/use the capability, assumptions and limits. Retire stale or superseded artifacts safely. Do not persist secrets, unverified speculation, unnecessary transcripts or project-specific changes globally without authority. Do not mistake independent investigation or necessary revalidation for waste.
 
 ## Recipe: update shared live tooling safely
 

@@ -22,7 +22,7 @@ Use one shared admission mechanism for cooperating descendants. Count admitted/i
 4. Hold capacity when pressure rises or data is uncertain. Under high or rapidly rising pressure, stop new admission promptly and reduce managed load safely. Use hysteresis and cooldowns to avoid oscillation; do not deliberately approach exhaustion to calibrate.
 5. Confirm actual release before reusing capacity. A completed worker can leave retained harness state or child processes. If growth persists, retire or renew sessions only with recoverable state and supported controls.
 
-Tune to the host and workloads rather than fixed universal RAM percentages or agent counts. Do not increase concurrency when contention, rework or quota consumption offsets its benefit.
+Tune to the host and workloads rather than fixed universal RAM percentages or agent counts. Do not increase concurrency when contention, rework or quota consumption offsets its benefit. Evaluate gains using verified delivered capabilities or comparable necessary verification work, not agent activity, administrative throughput or raw utilization. If useful ready work is being blocked by policy rather than capacity, investigate the policy instead of tuning hardware limits.
 
 ## Recipe: queue expensive operations
 
