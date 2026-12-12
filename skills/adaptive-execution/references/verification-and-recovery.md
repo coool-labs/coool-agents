@@ -10,6 +10,12 @@ Use an existing tracker/specification or minimal in-context mapping from require
 
 Protect the acceptance contract from implementation bias. Fix invalid checks against the original requirements and verify the correction; do not delete, skip or weaken valid checks to obtain a pass. A changed requirement needs appropriate authority. Completion requires sufficient evidence for the requested outcome, including integration where applicable; report material unverified requirements rather than claim success.
 
+## Recipe: fair incremental quality gates
+
+For concurrent incremental work, distinguish introduced regressions from existing debt. If the applicable acceptance policy permits a ratchet, compare against an identified, trusted baseline using stable violation identities (rule, affected entity and relevant scope), not aggregate counts or shifting line numbers; preserve multiplicity when several violations share an identity. Reject new or worsened violations attributable to the change, including effects outside edited files. A fix elsewhere must not offset a new violation. Pin or reconcile baseline revisions and check configurations; re-evaluate after integration when concurrent changes affect attribution. Test that the gate rejects a new violation, permits an unrelated change with unchanged debt, and cannot be bypassed by moving or renaming code. Record existing debt with an owner when needed; never silently rebaseline to hide failures.
+
+An incremental gate is not final acceptance. Existing defects that violate the goal, mandatory global gates, security constraints or shared contracts remain blockers at the appropriate scope. Escalate an unfair or unusable gate; do not bypass it. Keep the final integrated verification required by the user.
+
 ## Recipe: dependency-aware execution and evidence
 
 For complex work, identify cohesive units, prerequisites, shared assumptions, integration boundaries and expected evidence. For expensive or failure-prone transitions, define what permits the next action, what failure means and the appropriate repair or recovery path. Represent dependencies only as explicitly as needed, using the existing plan or tracker. Launch independent ready work in parallel when capacity and overhead justify it. Pipeline checks and reviews on stable interfaces while other work proceeds. Assign integration ownership and resolve cross-branch incompatibilities before final completion.

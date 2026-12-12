@@ -8,6 +8,10 @@ Send actionable information to the affected owner: what changed, impact or decis
 
 Use existing ownership and progress records to reduce repeated status requests. Keep references accessible across workspaces or worktrees, including relevant revision or freshness when needed. Retrieve only the details needed; do not attach full histories to every delegation. Preserve independent review by supplying requirements, relevant artifacts and constraints without anchoring conclusions. Do not hide material facts necessary for safe or accurate judgment.
 
+## Recipe: consolidate escalations
+
+When several workers may need decisions, use an existing issue/approval system or a canonical owner-facing register. Collect structured escalations from worker events or records deterministically; use stable identifiers, affected scope, evidence, decision required, urgency, owner and status. Use concurrency-safe updates; deduplicate equivalent requests without losing distinct conflicts, provenance or urgency. Reconcile open, resolved and superseded entries; preserve decisions and relay them to affected workers. Include the outstanding register or its reference in progress reports and handoffs. Urgent safety issues and time-critical decisions must be delivered promptly, not held for the next batch; verify delivery where possible. Do not rely on an orchestrator reading every transcript, or treat a file update as notification. Keep independent work moving while genuinely blocked work waits; never infer approval from silence.
+
 ## Recipe: discover, reuse, codify
 
 Before recreating a capability, search relevant existing tools, scripts, skills, project knowledge and artifacts within authorized scope. When repetition is observed or strongly expected, compare the cost of reuse/creation and maintenance with recurring execution cost. Workers surface valuable opportunities; the orchestrator coordinates one owner before multiple workers build the same helper. Use canonical, discoverable locations rather than private temporary copies. Verify accessibility across cooperating workspaces and communicate the reference to affected agents.
@@ -19,6 +23,10 @@ Choose the smallest durable representation:
 - A verified finding becomes scoped knowledge with evidence, applicability and freshness where relevant.
 
 Validate before sharing; for helpers that affect processes, permissions or resources, test safe behavior and failure paths before relying on them. Prefer existing implementations over generating new infrastructure. Share how to invoke/use the capability, assumptions and limits. Retire stale or superseded artifacts safely. Do not persist secrets, unverified speculation, unnecessary transcripts or project-specific changes globally without authority. Do not mistake independent investigation or necessary revalidation for waste.
+
+## Recipe: update shared live tooling safely
+
+Treat shared scripts, queues, collectors and watchdogs as live infrastructure. Assign one maintainer and coordinate changes with affected workers. Do not edit executable files in place while they may be read. Stage a complete replacement on the same filesystem, validate syntax, behavior and compatibility on harmless representative cases, then atomically publish it where supported, retaining a rollback version. Atomic publication alone does not guarantee safe live upgrades: running processes may retain old code, reopen files or use shared state and protocols. Pin compatible versions per invocation, or drain/quiesce affected users and reconcile state before switching incompatible versions. Preserve resource protection and admission authority throughout; never run two competing governors during handover. On failed validation or rollout, keep or restore a known-good compatible version after reconciling active operations. Test relevant race and failure paths before relying on changes.
 
 ## Recipe: context economics and continuity
 
