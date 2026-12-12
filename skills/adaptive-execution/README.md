@@ -1,63 +1,88 @@
-# adaptive-execution
+# Adaptive Execution
 
 **Better software. Less wasted intelligence.**
 
-`adaptive-execution` is a lightweight meta-skill that helps coding agents choose how to work: when to reason, act, delegate, parallelize, reuse context, communicate, recover and verify. It draws on knowledge already present in capable models rather than prescribing a fixed workflow, with the aim of reducing unnecessary work, token consumption and coordination without compromising correctness.
+A lightweight, harness-independent skill that helps AI coding agents work more effectively, from simple tasks to autonomous, multi-agent projects lasting days or weeks.
+
+Rather than prescribing a workflow, Adaptive Execution helps agents make better execution decisions, reuse established solutions, protect resources, recover from failures and continuously improve.
 
 ## Why?
 
-Coding agents often know how to solve a problem but execute it inefficiently. They may overplan simple changes, delegate tightly coupled tasks, repeatedly explore the same code, lose valuable context or continue reviewing work that is already sufficiently verified.
+Coding agents are capable of solving complex problems, but they don't always choose the most effective way to work.
 
-Adaptive Execution provides concise decision principles that help agents recognize these situations and adjust their approach. It works with both single-agent and multi-agent workflows.
+They delegate unnecessarily, miss opportunities for parallelism, repeat discoveries, waste context, overwhelm hardware, get stuck in unproductive loops and sometimes declare completion without sufficient evidence.
+
+Adaptive Execution addresses these problems by activating the intelligence already present in models and providing reusable guidance for recurring execution challenges.
+
+## What it does
+
+- **Intelligent orchestration.** Choose when to reason, act, delegate, parallelize or reorganize work.
+- **Context and token efficiency.** Preserve valuable knowledge, reduce redundant reasoning and minimize unnecessary communication.
+- **Adaptive resource management.** Discover sustainable concurrency, monitor resource pressure and coordinate expensive workloads without overwhelming the host.
+- **Sustained autonomous execution.** Maintain visibility, recoverable progress and continuous improvement throughout long-running goals.
+- **Reliable completion.** Establish observable acceptance criteria, verify actual outcomes and repair failures without repeating unaffected work.
+- **Compounding efficiency.** Turn recurring operations, discoveries and failures into reusable tools, knowledge and preventive checks.
 
 ## Installation and updates
 
-See the repository's [installation](../../README.md#install) and [update](../../README.md#update) guides.
+See the [installation](../../README.md#install) and [update](../../README.md#update) instructions in the repository README.
 
-Installation and updates are user-managed. Adaptive Execution has no required runtime dependencies and does not direct agents to install the skill or modify agent configuration as part of activation.
+No additional services, plugins or dependencies are required.
 
 ## Usage
 
-Activate the skill in any task:
+Ask your agent to use the skill:
 
 ```text
 Use adaptive-execution. Implement the feature described in docs/spec.md.
 ```
 
-For agents with native goal support:
+For harnesses supporting persistent goals:
 
 ```text
 /goal Use adaptive-execution. Implement docs/spec.md and satisfy its acceptance criteria.
 ```
 
-For regular use, you can optionally add this instruction to your global `AGENTS.md`, `CLAUDE.md` or equivalent agent instructions:
+To use it by default, add the following to your global agent instructions:
 
 ```text
 Use adaptive-execution.
 ```
 
-Simple tasks should remain simple. The skill does not require planning, delegation or additional artifacts when they would not help.
+The skill adapts its guidance to the complexity, duration and resource requirements of the task.
 
-## Principles
+## How it works
 
-- **Outcome first.** Optimize verified results, not activity or process.
-- **Proportional reasoning.** Think deeply when it matters; otherwise act directly.
-- **Delegation economics.** Delegate when the benefits outweigh the total overhead. Prioritize cohesive ownership and the critical path.
-- **Context and perspectives.** Reuse valuable knowledge, isolate independent judgment and renew context when beneficial.
-- **Efficient communication.** Share actionable information with affected agents and reference existing artifacts.
-- **Recoverability.** Preserve costly progress and reconcile actual state before resuming.
-- **Evidence over confidence.** Use reliable feedback, reuse valid evidence and stop when the required outcome is verified.
-- **Adaptive execution.** Adjust to changing circumstances, available capabilities and resource constraints without unnecessary bureaucracy.
-- **Compounding efficiency.** Turn recurring work into reusable tools, skills and shared knowledge when the investment pays off.
+Adaptive Execution combines lightweight decision principles with selectively loaded recipes.
+
+| Recipe | Purpose |
+|---|---|
+| [Resource governance](references/resource-governance.md) | Hardware monitoring, adaptive concurrency, workload scheduling and watchdogs |
+| [Coordination safety](references/coordination-safety.md) | Ownership, resource reservations and deadlock prevention |
+| [Sustained execution](references/sustained-execution.md) | Progress reporting, telemetry and continuous improvement |
+| [Verification and recovery](references/verification-and-recovery.md) | Acceptance criteria, targeted repair, dependency-aware verification and regression prevention |
+| [Knowledge and communication](references/knowledge-and-communication.md) | Efficient collaboration, context management and reusable capabilities |
+
+Agents consult relevant recipes before reinventing equivalent mechanisms. Simple tasks remain lightweight; complex goals receive deeper guidance when needed.
+
+## Design principles
+
+- Optimize verified outcomes, not activity.
+- Use the simplest effective execution strategy.
+- Maximize sustainable throughput, not agent count.
+- Prefer deterministic tooling over repeated inference.
+- Reuse existing capabilities before creating new ones.
+- Preserve progress and valid evidence.
+- Improve continuously without unnecessary bureaucracy.
+
+Adaptive Execution complements existing skills, task management, model routing, context compaction and continuity mechanisms rather than replacing them.
 
 ## Compatibility
 
-Adaptive Execution targets the Agent Skills format. It is designed to work across compatible coding agents, including OpenCode, Codex, Claude Code and GitHub Copilot.
+Designed for coding agents supporting the Agent Skills standard, including single-agent and multi-agent harnesses.
 
-It complements existing skills and native features, including [Continuity](../continuity), model routing, compaction, task management and goals. It does not replace them.
-
-Delegation, model selection, messaging, context renewal and budget enforcement depend on the capabilities of the underlying harness. Unsupported capabilities are not required. Skill activation also depends on the harness.
+The skill adapts to available capabilities. Resource enforcement, background supervision, scheduled reporting and automatic recovery depend on the underlying harness and execution environment.
 
 ## License
 
-See the [repository license](../../LICENSE).
+See the repository [LICENSE](../../LICENSE).
