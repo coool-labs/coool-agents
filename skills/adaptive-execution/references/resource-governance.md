@@ -13,7 +13,7 @@ Use OS-appropriate accounting without double-counting shared memory/process tree
 
 ## Adaptive concurrency and admission
 
-Use one admission authority for cooperating descendants (see coordination-safety). Count in-flight reservations as well as visible processes. Distinguish resident sessions, inference, expensive commands and exclusive resources; waiting still consumes memory.
+Use one admission authority for cooperating descendants (see coordination-safety). Count in-flight reservations as well as visible processes. Distinguish resident sessions, inference, expensive commands and exclusive resources; waiting still consumes memory. Treat observable inference availability, quota, provider concurrency and authorized spend as admission resources, not just model preferences.
 
 1. Start conservatively using observed demand, uncertainty, representative peaks and safety reserve, including orchestration/recovery capacity. Unknown/bursty workloads need headroom.
 2. Before admission, assess fresh pressure/trends, harness growth, reservations and expected peaks; queue work that does not fit.
@@ -22,6 +22,12 @@ Use one admission authority for cooperating descendants (see coordination-safety
 5. Confirm actual release before reusing capacity. Retire or renew growing retained sessions only with recoverable state and supported controls.
 
 Tune to actual workloads, not fixed RAM percentages/agent counts. Do not increase concurrency when contention, rework or quota costs outweigh gains. Investigate policy-blocked ready work instead of raising hardware limits.
+
+## Inference availability and routing
+
+Use this section independently when only inference is constrained; quota problems alone do not justify host supervision. Discover effective routing, fallback, retry and budget behavior (harness-native, plugin or otherwise). Respect the existing routing authority; avoid competing retry controllers, unauthorized credential/configuration changes and assumed quota/cancellation APIs. Coordinate admission with observed capacity; unknown quota is neither zero nor unlimited. Reserve orchestration, integration, independent verification and recovery capacity; reduce fan-out or execute directly when delegation cannot fit.
+
+Classify availability at the narrowest evidence-supported scope (model, endpoint, account, subscription, provider, shared billing pool); do not assume wider outage. Separate temporary throttling/backoff from exhausted quota, insufficient balance, invalid credentials and unavailable models. Distinguish persistent unavailability from capability gaps. Record sanitized diagnosis, scope, attempts and recovery condition once. Stronger models cannot replenish exhausted shared billing/quota; suspend futile retries/escalation there, not eligible authorized fallback elsewhere. Respect existing routing policy, required capability, provider restrictions and budgets; never incur unauthorized paid fallback. Unknown availability permits bounded discovery, not endless probing. Retry on plausible recovery evidence or supported backoff/reset signals; never invent reset times. If delegation alone is blocked, absorb/redistribute safely. Before capacity runs out, checkpoint and report; if none remains, rely on existing deterministic notification/recovery where available. Wait where supported.
 
 ## Queue expensive operations
 

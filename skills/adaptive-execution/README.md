@@ -16,12 +16,14 @@ Adaptive Execution addresses these problems by activating the intelligence alrea
 
 ## What it does
 
-- **Intelligent orchestration.** Choose when to reason, act, delegate, parallelize or reorganize work.
-- **Context and token efficiency.** Preserve valuable knowledge, reduce redundant reasoning and minimize unnecessary communication.
-- **Adaptive resource management.** Discover sustainable concurrency, monitor resource pressure and coordinate expensive workloads without overwhelming the host.
-- **Sustained autonomous execution.** Maintain visibility, recoverable progress and continuous improvement throughout long-running goals.
-- **Reliable completion.** Establish observable acceptance criteria, verify actual outcomes and repair failures without repeating unaffected work.
-- **Compounding efficiency.** Turn recurring operations, discoveries and failures into reusable tools, knowledge and preventive checks.
+- **Intelligent orchestration.** Dynamically decide when to reason, act, delegate, parallelize or reorganize work.
+- **Execution economics.** Eliminate unnecessary work, challenge inefficient methodologies and prevent governance from becoming a delivery bottleneck.
+- **Context and token efficiency.** Optimize context retention, reduce redundant reasoning and minimize coordination overhead.
+- **Resource-aware execution.** Discover sustainable concurrency, coordinate expensive workloads and protect host and inference capacity.
+- **Sustained autonomy.** Maintain recoverable progress, provide periodic status reports and continuously improve execution throughout long-running goals.
+- **Resilient delegation.** Recover interrupted work, contain failures, avoid futile retries and adapt to available models, quotas and resources.
+- **Reliable completion.** Prioritize working integrated capabilities, verify actual deliverables and preserve valid evidence during recovery.
+- **Compounding efficiency.** Turn recurring operations, discoveries and failures into reusable capabilities and preventive checks.
 
 ## Installation and updates
 
@@ -65,14 +67,19 @@ Adaptive Execution combines lightweight decision principles with selectively loa
 
 Agents consult relevant recipes before reinventing equivalent mechanisms. Simple tasks remain lightweight; complex goals receive deeper guidance when needed.
 
-## Design principles
+The principles and recipes are continuously refined using lessons from real autonomous, multi-agent development projects lasting days or weeks. New guidance is consolidated wherever possible to keep context overhead low.
+
+## Design philosophy
 
 - Optimize verified outcomes, not activity.
-- Use the simplest effective execution strategy.
+- Use the simplest effective strategy.
+- Deliver meaningful working capabilities early.
 - Maximize sustainable throughput, not agent count.
+- Eliminate unnecessary work before automating it.
 - Prefer deterministic tooling over repeated inference.
-- Reuse existing capabilities before creating new ones.
-- Preserve progress and valid evidence.
+- Reuse established solutions before inventing new ones.
+- Contain failures without losing valuable progress.
+- Preserve quality, security and required verification.
 - Improve continuously without unnecessary bureaucracy.
 
 Adaptive Execution complements existing skills, task management, model routing, context compaction and continuity mechanisms rather than replacing them.
@@ -81,7 +88,13 @@ Adaptive Execution complements existing skills, task management, model routing, 
 
 Designed for coding agents supporting the Agent Skills standard, including single-agent and multi-agent harnesses.
 
-The skill adapts to available capabilities. Resource enforcement, background supervision, scheduled reporting and automatic recovery depend on the underlying harness and execution environment.
+Adaptive Execution is harness, model, provider and plugin independent. It discovers and leverages existing capabilities rather than replacing or competing with them.
+
+It complements native and plugin-based orchestration, model routing, quota management, task management, context compaction and continuity mechanisms.
+
+Resource enforcement, independent supervision, scheduled reporting and automatic recovery depend on the capabilities of the underlying environment.
+
+No additional services, plugins or dependencies are required.
 
 ## License
 

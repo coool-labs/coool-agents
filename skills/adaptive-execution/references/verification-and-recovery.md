@@ -50,7 +50,8 @@ Capture expected/observed condition, artifact, actual diagnostics and execution 
 
 | Cause | Response |
 | --- | --- |
-| Transient external failure | Bounded safe retry/backoff, wait or authorized fallback |
+| Transient external failure | Bounded safe retry/backoff or authorized fallback |
+| Inference availability/quota/billing/credentials | Scope blocker; use eligible authorized capacity or wait for recovery conditions (see resource-governance) |
 | Correlated independent failures | Shared control/dependency/environment diagnosis first; coordinate retries |
 | Missing prerequisite/invalid environment/resource ceiling | Resolve prerequisite or safely adapt workload/allowance |
 | Incorrect implementation | Targeted repair and affected verification |
@@ -58,9 +59,15 @@ Capture expected/observed condition, artifact, actual diagnostics and execution 
 | Flawed assumption/design | Revisit decision and affected dependencies |
 | Insufficient capability/context | Change tools, context, perspective, model or ownership |
 | Ambiguity/missing authority | Resolve or escalate consequential uncertainty |
-| Repeated failure without progress | Change strategy or surface blocker |
+| Repeated failure without progress | Change strategy if justified or retain stable blocker |
 
-Use new evidence to choose next action; bound retries by progress, reversibility, budgets and consequence. Transient retries may be justified without new information. Preserve partial results; rerun discriminating and affected downstream checks. Add proportionate regression/preventive controls for consequential repeatable defects rather than accumulate irrelevant instructions.
+Choose next action from evidence. Bound cumulative attempts, time and cost by risk, reversibility and progress across resumes, fallbacks and redispatch, including automatic attempts where observable; a model change or duplicate event does not reset budgets. Transient retries may follow backoff; persistent unavailability needs plausible recovery or eligible alternative. Coalesce blockers (see knowledge-and-communication). Preserve partial results, rerun discriminating/affected checks and add proportionate preventive controls for consequential repeatable defects.
+
+## Delegated-run reconciliation
+
+A failed attempt is not terminal failure; automatic resumes or surviving descendants may still write (see coordination-safety). On terminal failure promptly salvage, absorb locally, reassign or deliberately defer based on critical path, authority, capability, remaining inference and recovery cost. Advance safe independent work pending reconciliation or justified recovery; do not redispatch on duplicate events. If retries cannot be controlled, stop initiating futile work, use supported cancellation/pause or escalate; never assume termination.
+
+A child terminating without a reliable report leaves an unverified candidate. After safe ownership reconciliation, establish changes, provenance, outstanding criteria and effects; preserve useful work and attributable valid evidence. Run outstanding canonical repository gates cheap-first where dependencies/policy permit (e.g. formatting, lint, build, tests; some linting requires compilation). Passing selected tests is not gate compliance. Repair and reverify affected scope, including the integrated artifact. Parent takeover does not waive independent review. Disclose unavailable required gates/review; leave affected claims unaccepted.
 
 ## Interruption and uncertain effects
 

@@ -8,7 +8,7 @@ Send affected owners what changed, impact/decision, evidence reference and urgen
 
 Workers explicitly disclose actual or suspected trust-boundary changes (identity, privileges, authentication/authorization, isolation, secrets, protective layers) as soon as consequential and in existing handoffs, identifying affected artifacts, implications and verification gaps, without secret values. Do this before dependent reliance or acceptance; do not wait for completion. Orchestrators use these signals plus risk-proportional inspection to trigger the security gate in verification-and-recovery; self-report alone is insufficient.
 
-For correlated failures, assign shared diagnosis and relay scope, evidence, uncertainty and next action; avoid redundant retries where justified, keep unaffected work moving.
+For correlated failures, assign shared diagnosis; relay scope, evidence, uncertainty and next action. Coalesce equivalent failures by affected scope and supported cause, not error text alone. Update one existing blocker with sanitized latest diagnostic, actual attempt count where observable, owner, recovery condition and next action; avoid repeated inference, dispatch or replanning. Preserve distinct failures, lifecycle transitions, urgency and due escalations; terminal events or changed recovery conditions are not duplicates. If notification controls are unavailable, avoid redundant reactions and disclose material limits. Keep unaffected work moving.
 
 ## Consolidate escalations
 
