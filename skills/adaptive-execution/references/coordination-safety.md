@@ -4,7 +4,7 @@ For concurrent writes, execution slots or constrained resources, reuse native co
 
 ## Cohesive ownership and integration
 
-Assign mutable areas, shared resources and integration ownership. Resolve material interface assumptions before dependent fan-out. Prefer nonoverlapping writes or isolated workspaces when worth integration cost; worktrees do not isolate ports, databases, simulators or caches. Protect user changes and publish contract changes promptly.
+Assign mutable areas, shared resources and integration ownership. Resolve material interface assumptions and validate uncertain consequential designs before dependent replication (see verification-and-recovery); release independent ready work without waiting. Prefer nonoverlapping writes or isolated workspaces when worth integration cost; worktrees do not isolate ports, databases, simulators or caches. Protect user changes and publish contract changes promptly.
 
 Bound unintegrated concurrent work by age, scope or coupling risk. Distinguish recoverable checkpoint, synchronization visible to collaborators, and integration with compatibility checks. A private WIP commit is only a checkpoint. At existing milestones/status checks, detect divergence, stale bases and unpublished changes; split coherent portions and reconcile against shared state. At the bound, if integration is unsafe, checkpoint, notify owners and arrange the next safe boundary or narrow/pause conflicting work. Reassess rather than extend indefinitely. Do not force incomplete changes onto trunk, overwrite others or push without authority.
 
