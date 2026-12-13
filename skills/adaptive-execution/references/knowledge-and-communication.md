@@ -12,7 +12,9 @@ For correlated failures, assign shared diagnosis; relay scope, evidence, uncerta
 
 ## Consolidate escalations
 
-Reuse a canonical issue/approval register for multiple workers' decisions. Aggregate deterministically with stable IDs, scope, provenance, evidence, decision, urgency, owner and status; concurrency-safe deduplication must preserve distinct conflicts. Reconcile resolved/superseded entries and relay decisions. Reference outstanding items in reports/handoffs. Deliver urgent alerts promptly and verify delivery where possible, not just write a file. Continue independent work; silence is not consent.
+Resolve technical uncertainty and disagreement at the authorized decision level, including difficult or consequential decisions within scope. Escalate to the appropriate owner when material requirements remain unresolved, approval/permission is missing or necessary resources cannot be secured within authority; distinguish requests for decisions from mandatory alerts/status. Explain affected scope, evidence, alternatives, recommendation and actual decision needed. Preserve explicit approval requirements and caution around irreversible or security-sensitive actions.
+
+Consolidate outstanding decisions using existing issue/approval state; aggregate deterministically where useful with stable IDs, scope, provenance, evidence, decision, urgency, owner and status. Preserve distinct conflicts, reconcile resolved/superseded entries and relay decisions. Reference outstanding items in reports/handoffs. Deliver urgent alerts promptly and verify delivery where possible, not just write a file. Continue independent work; silence is not consent.
 
 ## Discover, reuse, codify
 
