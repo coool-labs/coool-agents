@@ -22,13 +22,37 @@ Consolidate outstanding decisions in existing issue/approval state, aggregating 
 
 Before consequential design, inspect available representative projects and stated preferences for structure, naming, dependencies and ceremony. Requester-authored examples are preference evidence, not overriding requirements or permission to copy unrelated code. Use suitable conventional defaults; clarify only material unresolved preferences. Share relevant conventions/examples before dependent replication.
 
-Before plans, dependent dispatch or substantial common code, retrieve prior relevant findings; inspect project code, manifests/lockfiles, enabled modules, actual runtime/toolchain versions and targeted official docs/installed APIs as needed. Check standard-library, platform/framework features, configuration, official integrations and compatible established libraries for remaining gaps. Verify material versions, prerequisites and applicability; docs/examples are evidence, not authority. If information is missing, disclose material uncertainty, probe cheaply or use reversible assumptions when safe; otherwise defer commitment. Do not assert unsupported availability/absence. No exhaustive inventory or research for trivial code.
+Before substantial investigation or repeated troubleshooting, search relevant project knowledge not already current in context: findings, decisions, reusable tools and failed approaches. Search by component, error, API, domain terms and known paths/indexes; stop when further retrieval is unlikely to repay its cost. Confirm material applicability/freshness; do not delay urgent protection.
+
+Before plans, dependent dispatch or substantial common code, retrieve prior relevant findings; inspect project code, manifests/lockfiles, enabled modules, actual runtime/toolchain versions and targeted official docs/installed APIs as needed. Check standard-library, platform/framework features, configuration, official integrations and compatible established libraries for remaining gaps. Verify material versions, prerequisites and applicability; docs/examples are evidence, not authority. If information is missing, disclose material uncertainty, probe cheaply or use reversible assumptions when safe; otherwise defer commitment. Do not assert unsupported availability/absence. No exhaustive inventory or research for trivial work.
 
 Share selected capabilities, version/configuration constraints, usage, gaps and consequential rationale via existing briefs/references. Coordinate discovery/integration ownership when duplication is likely. Workers retrieve findings before related design/rediscovery; challenge unsuitable patterns and report alternatives before replication. Recheck changed versions, requirements or assumptions; preserve independent verification.
 
 Within authority eliminate unnecessary obligations, simplify and discover existing tools, scripts, skills and findings before creating equivalents. Weigh recurring savings against creation/maintenance costs. Use accessible canonical locations across workspaces; coordinate one owner for justified shared creation.
 
 Use the smallest durable form: deterministic tools/scripts, recurring judgment recipes/skills, or scoped evidenced knowledge. Validate new/materially changed helpers or those lacking sufficient current evidence, including safe control failure paths; reuse applicable validation. Share invocation, assumptions and limits. Retain lessons only when future value exceeds maintenance/retrieval cost: change, outcome (including supported negative results), task/environment/model/tool conditions and limits. Distinguish inconclusive from disproved; generalize only with evidence. Avoid repeating disproved approaches absent relevant change or required verification. Make knowledge discoverable at relevant decisions using existing locations; deduplicate, retrieve selectively and retire stale findings safely. No experiment ledger, secrets, speculation, unnecessary transcripts or unauthorized global policy changes. Preserve independent investigation and revalidation. Propagate validated prevention to affected active workers (rule/version, applicability, action); reconcile stale instructions/work, confirm consequential updates before reliance where supported, otherwise restrict affected reliance and disclose gaps. No blanket acknowledgement. Reconsider demand before adding governance for helpers; bound enabling work by net delivery/reliability benefit including deferred integration and maintenance. Preserve essential safety and verification.
+
+## Discoverable documentation and memory
+
+When durable project knowledge accumulates, organize it using existing accessible docs, trackers, continuity and memory mechanisms. Keep essential authorized instructions/navigation concise in the supported entry point (e.g. AGENTS.md); retrieve relevant details on demand. Fallback layout (create only needed destinations; prefer existing equivalents/local module docs):
+
+```text
+AGENTS.md               # essential guidance and pointers
+README.md               # project entry point
+docs/
+  README.md             # navigation: what is where and when to read
+  architecture.md       # boundaries and system structure
+  engineering.md        # conventions, workflows, recurring pitfalls
+  specs/                # authoritative product requirements
+  decisions/            # consequential rationale and status
+  knowledge/            # reusable findings and negative results
+  execution/            # plans/progress, only if not tracked elsewhere
+  evidence/             # retained verification material, not duplicate logs
+```
+
+Use searchable domain/component/task names and headings; add a concise retrieval cue where unclear. Use optional metadata (e.g. YAML tags) only if useful to existing retrieval/tools; avoid duplicate descriptions or custom indexes without demonstrated need. In large repositories colocate scoped docs with domains and index essential entry points. Search before writing; amend canonical entries or link related material. Distinguish authoritative requirements/instructions, accepted decisions, observations, hypotheses and temporary state; identify evidence, applicability and uncertainty. Mark superseded/invalidated knowledge with replacement links; preserve requirements and required history. Retain sensitive material only at authorized locations; no secrets in shared notes.
+
+Orchestrator coordinates shared locations/ownership; workers contribute there or hand off compact findings when isolated. Ensure authorized access across workspaces/renewal. Communicate consequential updates; consolidate misplaced, stale or duplicate entries during normal work within authority, preserving links/evidence. No mandatory inventory, migration, maintenance loop, per-finding file, metadata or duplicate continuity state. Judge economical discovery and reuse, not doc count.
 
 ## Update live shared tooling safely
 
